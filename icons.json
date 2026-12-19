@@ -4,6 +4,10 @@
     "author": "小胖子@xiaofeizaii",
     "icons": [
         {
+            "name": "SNTP1",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP1.png"
+        },
+        {
             "name": "SNTP11",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP11.png"
         },
@@ -26,6 +30,26 @@
         {
             "name": "SNTP16",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP16.png"
+        },
+        {
+            "name": "SNTP2",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP2.png"
+        },
+        {
+            "name": "SNTP3",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP3.png"
+        },
+        {
+            "name": "SNTP4",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP4.png"
+        },
+        {
+            "name": "SNTP5",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP5.png"
+        },
+        {
+            "name": "SNTP6",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP6.png"
         },
         {
             "name": "Yunhai_emby",
