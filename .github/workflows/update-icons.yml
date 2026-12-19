@@ -8,8 +8,8 @@ on:
       - "config.json"
       - "build.py"
   schedule:
-    # 每周一北京时间 12:00（UTC 04:00）自动同步外部图标库更新
-    - cron: "0 4 * * 1"
+    # 每天北京时间 12:00（UTC 04:00）自动同步外部图标库更新
+    - cron: "0 4 * * *"
   workflow_dispatch:
 
 permissions:
