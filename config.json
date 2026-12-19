@@ -1,6 +1,6 @@
 {
   "github": {
-    "user": "fattyboon96",
+    "user": "FattyB-Hub",
     "repo": "emby-icons",
     "branch": "main",
     "cdn": "raw"
@@ -8,7 +8,7 @@
   "meta": {
     "name": "Emby 混合图标库",
     "description": "整合 TFEL、五芙临门、豆哥图标库与自有图标",
-    "author": "fattyboon96"
+    "author": "FattyB-Hub"
   },
   "output": {
     "json_file": "icons.json",
