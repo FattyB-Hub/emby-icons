@@ -19,6 +19,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote, unquote, urlparse, urlunparse
@@ -28,6 +29,38 @@ CONFIG_PATH = ROOT / "config.json"
 MIRROR_ROOT = ROOT / "mirrored"
 VALID_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".svg", ".ico"}
 USER_AGENT = "emby-icon-hub-builder/1.0"
+BEIJING_TZ = timezone(timedelta(hours=8))
+
+
+def resolve_description(
+    template: str,
+    existing_json_path: Path,
+    new_name: str,
+    new_author: str,
+    new_icons: list[dict[str, str]],
+) -> str:
+    if "{date}" not in template:
+        return template
+
+    today_str = datetime.now(BEIJING_TZ).strftime("%y%m%d")
+    new_desc = template.replace("{date}", today_str)
+
+    if existing_json_path.exists():
+        try:
+            old_data = json.loads(existing_json_path.read_text(encoding="utf-8"))
+            old_desc = str(old_data.get("description", ""))
+            pattern = "^" + re.escape(template).replace(r"\{date\}", r"(\d{6})") + "$"
+            if (
+                re.match(pattern, old_desc)
+                and old_data.get("name") == new_name
+                and old_data.get("author") == new_author
+                and old_data.get("icons") == new_icons
+            ):
+                return old_desc
+        except (OSError, json.JSONDecodeError):
+            pass
+
+    return new_desc
 
 
 def load_config(path: Path) -> dict[str, Any]:
@@ -303,6 +336,7 @@ def render_grid_table(icons: list[dict[str, str]], columns: int) -> str:
 
 def generate_readme(
     cfg: dict[str, Any],
+    description: str,
     total_count: int,
     groups: list[tuple[str, str, list[dict[str, str]]]],
 ) -> str:
@@ -321,7 +355,7 @@ def generate_readme(
     lines = [
         f"# {meta.get('name', '我的图标库')}",
         "",
-        meta.get("description", ""),
+        description,
         "",
         "## 订阅地址",
         "",
@@ -417,15 +451,24 @@ def main() -> None:
     # 3. 合并去重
     final_icons, final_groups = merge_and_dedupe(groups, dedupe_mode)
 
-    # 4. 写入 JSON
+    # 4. 写入 JSON（仅在实际有内容变动时刷新当前版本 yymmdd）
     meta = cfg.get("meta", {})
+    json_path = ROOT / out_cfg.get("json_file", "icons.json")
+    meta_name = meta.get("name", "我的图标库")
+    meta_author = meta.get("author", "")
+    resolved_desc = resolve_description(
+        meta.get("description", ""),
+        json_path,
+        meta_name,
+        meta_author,
+        final_icons,
+    )
     output_payload = {
-        "name": meta.get("name", "我的图标库"),
-        "description": meta.get("description", ""),
-        "author": meta.get("author", ""),
+        "name": meta_name,
+        "description": resolved_desc,
+        "author": meta_author,
         "icons": final_icons,
     }
-    json_path = ROOT / out_cfg.get("json_file", "icons.json")
     json_path.write_text(
         json.dumps(output_payload, ensure_ascii=False, indent=4) + "\n",
         encoding="utf-8",
@@ -436,7 +479,7 @@ def main() -> None:
     if out_cfg.get("generate_readme", True):
         readme_path = ROOT / out_cfg.get("readme_file", "README.md")
         readme_path.write_text(
-            generate_readme(cfg, len(final_icons), final_groups),
+            generate_readme(cfg, resolved_desc, len(final_icons), final_groups),
             encoding="utf-8",
         )
         print(f"已更新 {readme_path.name}。")
