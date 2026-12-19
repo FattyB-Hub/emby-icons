@@ -1,6 +1,6 @@
-# Emby 混合图标库
+# 小胖子图标库
 
-整合 TFEL、五芙临门、豆哥图标库与自有图标
+小胖子@xiaofeizaii｜整合 TFEL @FridayET_bot、五芙 @xiyu、豆哥图标库与自有图标
 
 ## 订阅地址
 
