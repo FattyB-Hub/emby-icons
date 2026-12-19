@@ -181,10 +181,18 @@ def collect_external_source(
     include = source.get("include") or []
     exclude = source.get("exclude") or []
 
+    target_dir = MIRROR_ROOT / slugify(source.get("slug") or src_name)
+    manifest_path = target_dir / "_manifest.json"
+
     print(f"正在拉取外部源：{src_name} ({mode} 模式)...")
     try:
         raw_icons = fetch_external_json(src_url)
     except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, OSError) as exc:
+        if mode == "mirror" and manifest_path.exists():
+            print(f"  [警告] 拉取 {src_name} 失败（{exc}），已自动回退使用本地镜像备份。")
+            cached = json.loads(manifest_path.read_text(encoding="utf-8"))
+            print(f"  -> 从本地镜像恢复 {len(cached)} 个图标")
+            return cached
         print(f"  [错误] 拉取 {src_name} 失败，已跳过：{exc}")
         return []
 
@@ -203,7 +211,6 @@ def collect_external_source(
         )
 
     if mode == "mirror" and filtered:
-        target_dir = MIRROR_ROOT / slugify(src_name)
         target_dir.mkdir(parents=True, exist_ok=True)
         with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
             futures = [
@@ -211,6 +218,10 @@ def collect_external_source(
                 for item in filtered
             ]
             filtered = [f.result() for f in futures]
+        manifest_path.write_text(
+            json.dumps(filtered, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
 
     print(f"  -> 获取 {len(filtered)} 个图标")
     return filtered

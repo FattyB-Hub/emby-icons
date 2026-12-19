@@ -24,27 +24,30 @@
   "external_sources": [
     {
       "name": "TFEL 图标",
+      "slug": "tfel",
       "url": "https://tfel-emby.pages.dev/TFEL-Emby.json",
       "enabled": true,
-      "mode": "reference",
+      "mode": "mirror",
       "prefix": "",
       "include": [],
       "exclude": []
     },
     {
       "name": "五芙临门",
+      "slug": "wufu",
       "url": "https://raw.githubusercontent.com/xiyuliu509/Player-Icon/refs/heads/master/invisible.json",
       "enabled": true,
-      "mode": "reference",
+      "mode": "mirror",
       "prefix": "",
       "include": [],
       "exclude": []
     },
     {
       "name": "豆哥 Embyicon",
+      "slug": "douge",
       "url": "https://raw.githubusercontent.com/jehovist/icon/refs/heads/main/Embyicon.json",
       "enabled": true,
-      "mode": "reference",
+      "mode": "mirror",
       "prefix": "",
       "include": [],
       "exclude": []
