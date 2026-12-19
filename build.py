@@ -21,7 +21,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 from typing import Any
-from urllib.parse import quote, unquote, urlparse
+from urllib.parse import quote, unquote, urlparse, urlunparse
 
 ROOT = Path(__file__).resolve().parent
 CONFIG_PATH = ROOT / "config.json"
@@ -100,8 +100,15 @@ def collect_local_icons(local_cfg: dict[str, Any], base_url: str) -> list[dict[s
     return icons
 
 
+def normalize_url(url: str) -> str:
+    parsed = urlparse(url)
+    safe_path = quote(unquote(parsed.path), safe="/:@!$&'()*+,;=-._~")
+    safe_query = quote(unquote(parsed.query), safe="=&:@!$'*+,;/?-._~")
+    return urlunparse(parsed._replace(path=safe_path, query=safe_query))
+
+
 def http_get_bytes(url: str, timeout: int = 20) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    req = urllib.request.Request(normalize_url(url), headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read()
 
