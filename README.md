@@ -13,11 +13,11 @@
 
 | 来源 | 模式 | 数量 |
 | :--- | :---: | ---: |
-| 自有图标 | `local` | 2 |
+| 自有图标 | `local` | 8 |
 | TFEL 图标 | `mirror` | 582 |
 | 五芙临门 | `mirror` | 119 |
 | 豆哥 Embyicon | `mirror` | 17 |
-| **合计** | - | **720** |
+| **合计** | - | **726** |
 
 ## 快速维护指南
 
@@ -30,10 +30,11 @@
 
 ## 图标预览
 
-### 自有图标（2）
+### 自有图标（8）
 
 | 图标 | 图标 | 图标 | 图标 | 图标 | 图标 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP11.png" width="48" height="48" alt="SNTP11"><br><sub>SNTP11</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP12.png" width="48" height="48" alt="SNTP12"><br><sub>SNTP12</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP13.png" width="48" height="48" alt="SNTP13"><br><sub>SNTP13</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP14.png" width="48" height="48" alt="SNTP14"><br><sub>SNTP14</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP15.png" width="48" height="48" alt="SNTP15"><br><sub>SNTP15</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP16.png" width="48" height="48" alt="SNTP16"><br><sub>SNTP16</sub> |
 | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Yunhai_emby.png" width="48" height="48" alt="Yunhai_emby"><br><sub>Yunhai_emby</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Yunhai_porn.png" width="48" height="48" alt="Yunhai_porn"><br><sub>Yunhai_porn</sub> |  |  |  |  |
 
 <details>
