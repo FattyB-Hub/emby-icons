@@ -1,6 +1,6 @@
 # 小胖子图标库
 
-小胖子@xiaofeizaii｜整合 TFEL @FridayET_bot、五芙 @xiyu、豆哥图标库与自有图标
+小胖子@xiaofeizaii｜整合 TFEL @FridayET_bot、五芙 @xiyu、豆哥图标库与自有图标｜当前版本 261219
 
 ## 订阅地址
 
