@@ -1,0 +1,53 @@
+{
+  "github": {
+    "user": "fattyboon96",
+    "repo": "emby-icons",
+    "branch": "main",
+    "cdn": "raw"
+  },
+  "meta": {
+    "name": "Emby 混合图标库",
+    "description": "整合 TFEL、五芙临门、豆哥图标库与自有图标",
+    "author": "fattyboon96"
+  },
+  "output": {
+    "json_file": "icons.json",
+    "readme_file": "README.md",
+    "generate_readme": true,
+    "readme_columns": 6
+  },
+  "local": {
+    "dir": "images",
+    "enabled": true
+  },
+  "dedupe_mode": "rename",
+  "external_sources": [
+    {
+      "name": "TFEL 图标",
+      "url": "https://tfel-emby.pages.dev/TFEL-Emby.json",
+      "enabled": true,
+      "mode": "reference",
+      "prefix": "",
+      "include": [],
+      "exclude": []
+    },
+    {
+      "name": "五芙临门",
+      "url": "https://raw.githubusercontent.com/xiyuliu509/Player-Icon/refs/heads/master/invisible.json",
+      "enabled": true,
+      "mode": "reference",
+      "prefix": "",
+      "include": [],
+      "exclude": []
+    },
+    {
+      "name": "豆哥 Embyicon",
+      "url": "https://raw.githubusercontent.com/jehovist/icon/refs/heads/main/Embyicon.json",
+      "enabled": true,
+      "mode": "reference",
+      "prefix": "",
+      "include": [],
+      "exclude": []
+    }
+  ]
+}
