@@ -13,11 +13,11 @@
 
 | 来源 | 模式 | 数量 |
 | :--- | :---: | ---: |
-| 自有图标 | `local` | 38 |
+| 自有图标 | `local` | 41 |
 | TFEL 图标 | `mirror` | 582 |
 | 五芙临门 | `mirror` | 119 |
 | 豆哥 Embyicon | `mirror` | 17 |
-| **合计** | - | **756** |
+| **合计** | - | **759** |
 
 ## 快速维护指南
 
@@ -31,7 +31,7 @@
 ## 图标预览
 
 <details>
-<summary><strong>自有图标</strong>（共 38 个，点击展开预览）</summary>
+<summary><strong>自有图标</strong>（共 41 个，点击展开预览）</summary>
 
 | 图标 | 图标 | 图标 | 图标 | 图标 | 图标 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -40,8 +40,8 @@
 | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Omega_Black.png" width="48" height="48" alt="Alpha_Omega_Black"><br><sub>Alpha_Omega_Black</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Omega_White.png" width="48" height="48" alt="Alpha_Omega_White"><br><sub>Alpha_Omega_White</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Porn.png" width="48" height="48" alt="Alpha_Porn"><br><sub>Alpha_Porn</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Porn_Black.png" width="48" height="48" alt="Alpha_Porn_Black"><br><sub>Alpha_Porn_Black</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Porn_White.png" width="48" height="48" alt="Alpha_Porn_White"><br><sub>Alpha_Porn_White</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Pro.png" width="48" height="48" alt="Alpha_Pro"><br><sub>Alpha_Pro</sub> |
 | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Pro_Black.png" width="48" height="48" alt="Alpha_Pro_Black"><br><sub>Alpha_Pro_Black</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Pro_White.png" width="48" height="48" alt="Alpha_Pro_White"><br><sub>Alpha_Pro_White</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_White.png" width="48" height="48" alt="Alpha_White"><br><sub>Alpha_White</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Liminal_2_0_Luxrealm.png" width="48" height="48" alt="Liminal_2_0_Luxrealm"><br><sub>Liminal_2_0_Luxrealm</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Liminal_302.png" width="48" height="48" alt="Liminal_302"><br><sub>Liminal_302</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Liminal_302_Next.png" width="48" height="48" alt="Liminal_302_Next"><br><sub>Liminal_302_Next</sub> |
 | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Liminal_ONE.png" width="48" height="48" alt="Liminal_ONE"><br><sub>Liminal_ONE</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/QM_YG_1.png" width="48" height="48" alt="QM_YG_1"><br><sub>QM_YG_1</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/QM_YG_2.png" width="48" height="48" alt="QM_YG_2"><br><sub>QM_YG_2</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/QM_YG_3.png" width="48" height="48" alt="QM_YG_3"><br><sub>QM_YG_3</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/QM_YG_3_Black.png" width="48" height="48" alt="QM_YG_3_Black"><br><sub>QM_YG_3_Black</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/QM_YG_4.png" width="48" height="48" alt="QM_YG_4"><br><sub>QM_YG_4</sub> |
-| <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP1.png" width="48" height="48" alt="SNTP1"><br><sub>SNTP1</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP2.png" width="48" height="48" alt="SNTP2"><br><sub>SNTP2</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP3.png" width="48" height="48" alt="SNTP3"><br><sub>SNTP3</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP4.png" width="48" height="48" alt="SNTP4"><br><sub>SNTP4</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP5.png" width="48" height="48" alt="SNTP5"><br><sub>SNTP5</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP6.png" width="48" height="48" alt="SNTP6"><br><sub>SNTP6</sub> |
-| <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Yunhai_emby.png" width="48" height="48" alt="Yunhai_emby"><br><sub>Yunhai_emby</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Yunhai_porn.png" width="48" height="48" alt="Yunhai_porn"><br><sub>Yunhai_porn</sub> |  |  |  |  |
+| <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Shenmiliwu_AI_1.png" width="48" height="48" alt="Shenmiliwu_AI_1"><br><sub>Shenmiliwu_AI_1</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Shenmiliwu_AI_2.png" width="48" height="48" alt="Shenmiliwu_AI_2"><br><sub>Shenmiliwu_AI_2</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Shenmiliwu_AI_2_Glow.png" width="48" height="48" alt="Shenmiliwu_AI_2_Glow"><br><sub>Shenmiliwu_AI_2_Glow</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP1.png" width="48" height="48" alt="SNTP1"><br><sub>SNTP1</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP2.png" width="48" height="48" alt="SNTP2"><br><sub>SNTP2</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP3.png" width="48" height="48" alt="SNTP3"><br><sub>SNTP3</sub> |
+| <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP4.png" width="48" height="48" alt="SNTP4"><br><sub>SNTP4</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP5.png" width="48" height="48" alt="SNTP5"><br><sub>SNTP5</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP6.png" width="48" height="48" alt="SNTP6"><br><sub>SNTP6</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Yunhai_emby.png" width="48" height="48" alt="Yunhai_emby"><br><sub>Yunhai_emby</sub> | <img src="https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Yunhai_porn.png" width="48" height="48" alt="Yunhai_porn"><br><sub>Yunhai_porn</sub> |  |
 
 </details>
 
