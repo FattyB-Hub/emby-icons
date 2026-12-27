@@ -1,6 +1,6 @@
 {
     "name": "小胖子图标库",
-    "description": "收录自制图标，并整合 TFEL（@FridayET_bot）、五芙（@xiyu）及豆哥图标库。维护：小胖子（@xiaofeizaii）｜当前版本 261227",
+    "description": "收录自制图标，并整合 TFEL（@FridayET_bot）、五芙（@xiyu）及豆哥图标库。维护：小胖子（@xiaofeizaii）｜当前版本 261228",
     "author": "小胖子@xiaofeizaii",
     "icons": [
         {
@@ -86,6 +86,30 @@
         {
             "name": "Alpha_White",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_White.png"
+        },
+        {
+            "name": "FY_Caihong",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/FY_Caihong.png"
+        },
+        {
+            "name": "FY_Chuidaniu",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/FY_Chuidaniu.png"
+        },
+        {
+            "name": "FY_Chuidaniu_FYMS",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/FY_Chuidaniu_FYMS.png"
+        },
+        {
+            "name": "FY_Chuixiaoniu",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/FY_Chuixiaoniu.png"
+        },
+        {
+            "name": "FY_Xingkong",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/FY_Xingkong.png"
+        },
+        {
+            "name": "FY_Youqibing",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/FY_Youqibing.png"
         },
         {
             "name": "Liminal_2_0_Luxrealm",
@@ -572,7 +596,7 @@
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/mirrored/tfel/FY_NSFW_b8a12178.png"
         },
         {
-            "name": "FY_Caihong",
+            "name": "FY_Caihong_1",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/mirrored/tfel/FY_Caihong_93a5c32c.png"
         },
         {
@@ -604,11 +628,11 @@
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/mirrored/tfel/FY_CDN4_290b1db8.png"
         },
         {
-            "name": "FY_Xingkong",
+            "name": "FY_Xingkong_1",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/mirrored/tfel/FY_Xingkong_3178cc44.png"
         },
         {
-            "name": "FY_Youqibing",
+            "name": "FY_Youqibing_1",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/mirrored/tfel/FY_Youqibing_6b08151b.png"
         },
         {
