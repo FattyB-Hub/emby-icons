@@ -8,28 +8,84 @@
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha.png"
         },
         {
+            "name": "Alpha_Black",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Black.png"
+        },
+        {
             "name": "Alpha_Drama",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Drama.png"
+        },
+        {
+            "name": "Alpha_Drama_Black",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Drama_Black.png"
+        },
+        {
+            "name": "Alpha_Drama_White",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Drama_White.png"
         },
         {
             "name": "Alpha_Kids",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Kids.png"
         },
         {
+            "name": "Alpha_Kids_Black",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Kids_Black.png"
+        },
+        {
+            "name": "Alpha_Kids_White",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Kids_White.png"
+        },
+        {
             "name": "Alpha_Music",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Music.png"
+        },
+        {
+            "name": "Alpha_Music_Black",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Music_Black.png"
+        },
+        {
+            "name": "Alpha_Music_White",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Music_White.png"
         },
         {
             "name": "Alpha_Omega",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Omega.png"
         },
         {
+            "name": "Alpha_Omega_Black",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Omega_Black.png"
+        },
+        {
+            "name": "Alpha_Omega_White",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Omega_White.png"
+        },
+        {
             "name": "Alpha_Porn",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Porn.png"
         },
         {
+            "name": "Alpha_Porn_Black",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Porn_Black.png"
+        },
+        {
+            "name": "Alpha_Porn_White",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Porn_White.png"
+        },
+        {
             "name": "Alpha_Pro",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Pro.png"
+        },
+        {
+            "name": "Alpha_Pro_Black",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Pro_Black.png"
+        },
+        {
+            "name": "Alpha_Pro_White",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Pro_White.png"
+        },
+        {
+            "name": "Alpha_White",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_White.png"
         },
         {
             "name": "Liminal_2_0_Luxrealm",
