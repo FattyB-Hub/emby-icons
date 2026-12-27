@@ -1,8 +1,52 @@
 {
     "name": "小胖子图标库",
-    "description": "收录自制图标，并整合 TFEL（@FridayET_bot）、五芙（@xiyu）及豆哥图标库。维护：小胖子（@xiaofeizaii）｜当前版本 261219",
+    "description": "收录自制图标，并整合 TFEL（@FridayET_bot）、五芙（@xiyu）及豆哥图标库。维护：小胖子（@xiaofeizaii）｜当前版本 261227",
     "author": "小胖子@xiaofeizaii",
     "icons": [
+        {
+            "name": "Alpha",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha.png"
+        },
+        {
+            "name": "Alpha_Drama",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Drama.png"
+        },
+        {
+            "name": "Alpha_Kids",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Kids.png"
+        },
+        {
+            "name": "Alpha_Music",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Music.png"
+        },
+        {
+            "name": "Alpha_Omega",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Omega.png"
+        },
+        {
+            "name": "Alpha_Porn",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Porn.png"
+        },
+        {
+            "name": "Alpha_Pro",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Alpha_Pro.png"
+        },
+        {
+            "name": "Liminal_2_0_Luxrealm",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Liminal_2_0_Luxrealm.png"
+        },
+        {
+            "name": "Liminal_302",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Liminal_302.png"
+        },
+        {
+            "name": "Liminal_302_Next",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Liminal_302_Next.png"
+        },
+        {
+            "name": "Liminal_ONE",
+            "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/Liminal_ONE.png"
+        },
         {
             "name": "SNTP1",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/images/SNTP1.png"
@@ -84,11 +128,11 @@
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/mirrored/tfel/9Club_815193cc.png"
         },
         {
-            "name": "Alpha",
+            "name": "Alpha_1",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/mirrored/tfel/Alpha_fb6aa1c0.png"
         },
         {
-            "name": "Alpha_Pro",
+            "name": "Alpha_Pro_1",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/mirrored/tfel/Alpha_Pro_1e53c1bc.png"
         },
         {
@@ -108,11 +152,11 @@
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/mirrored/tfel/Alpha_Comic_2567dfbb.png"
         },
         {
-            "name": "Alpha_Drama",
+            "name": "Alpha_Drama_1",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/mirrored/tfel/Alpha_Drama_263e6207.png"
         },
         {
-            "name": "Alpha_Omega",
+            "name": "Alpha_Omega_1",
             "url": "https://raw.githubusercontent.com/FattyB-Hub/emby-icons/main/mirrored/tfel/Alpha_Omega_bd009a2a.png"
         },
         {
